@@ -1,23 +1,23 @@
 {
-  "updated_at_utc": "2026-11-19 09:25",
-  "decided_signals_total": 10,
-  "window": 10,
+  "updated_at_utc": "2026-12-05 16:55",
+  "decided_signals_total": 20,
+  "window": 20,
   "overall": {
-    "n": 10,
-    "win_rate": 0.4,
-    "sl_rate": 0.4,
-    "timeout_rate": 0.2,
-    "avg_exit_pct": -0.14,
-    "expectancy_R": -0.039
+    "n": 20,
+    "win_rate": 0.35,
+    "sl_rate": 0.5,
+    "timeout_rate": 0.15,
+    "avg_exit_pct": -0.59,
+    "expectancy_R": -0.169
   },
   "by_lane": {
     "PERSISTENT": {
-      "n": 3,
-      "win_rate": 0.667,
-      "sl_rate": 0.333,
+      "n": 7,
+      "win_rate": 0.571,
+      "sl_rate": 0.429,
       "timeout_rate": 0.0,
-      "avg_exit_pct": 1.17,
-      "expectancy_R": 0.333,
+      "avg_exit_pct": 0.5,
+      "expectancy_R": 0.143,
       "decision": "عينة صغيرة (<15)"
     },
     "SQUEEZE": {
@@ -30,12 +30,12 @@
       "decision": "عينة صغيرة (<15)"
     },
     "STRICT": {
-      "n": 6,
+      "n": 12,
       "win_rate": 0.167,
-      "sl_rate": 0.5,
-      "timeout_rate": 0.333,
-      "avg_exit_pct": -1.39,
-      "expectancy_R": -0.399,
+      "sl_rate": 0.583,
+      "timeout_rate": 0.25,
+      "avg_exit_pct": -1.57,
+      "expectancy_R": -0.448,
       "decision": "عينة صغيرة (<15)"
     }
   },
