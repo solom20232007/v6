@@ -1,23 +1,23 @@
 {
-  "updated_at_utc": "2026-12-05 16:55",
-  "decided_signals_total": 20,
-  "window": 20,
+  "updated_at_utc": "2026-12-18 11:05",
+  "decided_signals_total": 30,
+  "window": 30,
   "overall": {
-    "n": 20,
-    "win_rate": 0.35,
-    "sl_rate": 0.5,
-    "timeout_rate": 0.15,
-    "avg_exit_pct": -0.59,
-    "expectancy_R": -0.169
+    "n": 30,
+    "win_rate": 0.333,
+    "sl_rate": 0.433,
+    "timeout_rate": 0.233,
+    "avg_exit_pct": -0.57,
+    "expectancy_R": -0.163
   },
   "by_lane": {
     "PERSISTENT": {
-      "n": 7,
-      "win_rate": 0.571,
-      "sl_rate": 0.429,
-      "timeout_rate": 0.0,
-      "avg_exit_pct": 0.5,
-      "expectancy_R": 0.143,
+      "n": 10,
+      "win_rate": 0.5,
+      "sl_rate": 0.4,
+      "timeout_rate": 0.1,
+      "avg_exit_pct": 0.2,
+      "expectancy_R": 0.057,
       "decision": "عينة صغيرة (<15)"
     },
     "SQUEEZE": {
@@ -30,16 +30,37 @@
       "decision": "عينة صغيرة (<15)"
     },
     "STRICT": {
-      "n": 12,
-      "win_rate": 0.167,
-      "sl_rate": 0.583,
-      "timeout_rate": 0.25,
-      "avg_exit_pct": -1.57,
-      "expectancy_R": -0.448,
-      "decision": "عينة صغيرة (<15)"
+      "n": 19,
+      "win_rate": 0.211,
+      "sl_rate": 0.474,
+      "timeout_rate": 0.316,
+      "avg_exit_pct": -1.19,
+      "expectancy_R": -0.34,
+      "decision": "تشديد"
     }
   },
-  "adjustments": {},
+  "adjustments": {
+    "FINAL_SCORE": {
+      "from": 80,
+      "to": 81,
+      "net_votes": 1
+    },
+    "FINAL_MIN_BUY_PRESSURE": {
+      "from": 0.55,
+      "to": 0.57,
+      "net_votes": 1
+    },
+    "FINAL_MIN_ACCELERATION": {
+      "from": 1.2,
+      "to": 1.4,
+      "net_votes": 1
+    },
+    "FINAL_MIN_VOLUME_15M": {
+      "from": 4.0,
+      "to": 4.2,
+      "net_votes": 1
+    }
+  },
   "dry_run": false,
   "note": "expectancy_R = متوسط (النتيجة % / نسبة SL). موجب = رابح. التعادل عند فوز ~40% لو TP1=1.5R."
 }
